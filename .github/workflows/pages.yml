@@ -2,7 +2,7 @@ name: Deploy site
 
 # Publishes this repo (privacy policy for the
 # Canyon Creek iOS game) to GitHub Pages on every push to main.
-# Served at: https://<owner>.github.io/canyon-creek-site/
+# Served at: https://<owner>.github.io/canyon-creek-site/privacy/ (there is no page at the root)
 #
 # Custom domain: set it under the repo's Settings → Pages → Custom domain (DNS
 # CNAME → amaraa87.github.io), then enable "Enforce HTTPS". A CNAME file is
@@ -27,13 +27,11 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}privacy/
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
+      - uses: actions/configure-pages@v5  # Pages itself was turned on once by hand: this token may not do it
 
       - uses: actions/upload-pages-artifact@v3
         with:
