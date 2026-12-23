@@ -1,8 +1,8 @@
 name: Deploy site
 
-# Publishes this repo (privacy policy for the
+# Publishes this repo (privacy policy and support page for the
 # Canyon Creek iOS game) to GitHub Pages on every push to main.
-# Served at: https://<owner>.github.io/canyon-creek-site/privacy/ (there is no page at the root)
+# Served at: https://<owner>.github.io/canyon-creek-site/privacy/ and /support/ (there is no page at the root)
 #
 # Custom domain: set it under the repo's Settings → Pages → Custom domain (DNS
 # CNAME → amaraa87.github.io), then enable "Enforce HTTPS". A CNAME file is
